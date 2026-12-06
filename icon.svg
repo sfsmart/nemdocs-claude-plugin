@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>NemDocs</title>
+  <defs>
+    <radialGradient id="warm" cx="0.38" cy="0.36" r="0.62">
+      <stop offset="0" stop-color="#dcc1af"/>
+      <stop offset="0.55" stop-color="#d9c9bf"/>
+      <stop offset="1" stop-color="#d9c9bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.78" r="0.35">
+      <stop offset="0" stop-color="#dcc3b4"/>
+      <stop offset="1" stop-color="#dcc3b4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="72" fill="#d1d0cf"/>
+  <rect width="512" height="512" rx="72" fill="url(#warm)"/>
+  <rect width="512" height="512" rx="72" fill="url(#glow)"/>
+  <path fill="#070e12" d="M146 384V137h46l132 178V137h44v247h-46L190 206v178z"/>
+</svg>

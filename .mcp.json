@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nemdocs": {
+      "type": "http",
+      "url": "https://api.nemdocs.com/evidence/mcp"
+    }
+  }
+}

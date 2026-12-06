@@ -1,0 +1,16 @@
+{
+  "name": "nemdocs",
+  "owner": {
+    "name": "NemDocs",
+    "email": "support@nemdocs.com"
+  },
+  "description": "The NemDocs plugin for Claude.",
+  "plugins": [
+    {
+      "name": "nemdocs",
+      "source": "./",
+      "description": "Ask Claude about your firm's NemDocs matters and get answers quoted and cited from your own case documents. For law firms already using NemDocs.",
+      "version": "0.2.18"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "nemdocs",
+  "displayName": "NemDocs",
+  "version": "0.2.18",
+  "description": "Ask Claude about your firm's NemDocs matters and get answers quoted and cited from your own case documents. For law firms already using NemDocs.",
+  "author": {
+    "name": "NemDocs",
+    "email": "support@nemdocs.com"
+  },
+  "homepage": "https://nemdocs.com",
+  "documentationUrl": "https://app.nemdocs.com/help/claude",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "privacyPolicyUrl": "https://app.nemdocs.com/privacy-policy"
+}
